@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<HBox minWidth="600.0" prefHeight="720.0" prefWidth="1280.0" spacing="16.0" style="-fx-background-color: #212121;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="junior.sergivaldo.mymind.NotaControlador">
+   <children>
+      <VBox maxHeight="1.7976931348623157E308" maxWidth="300.0" minWidth="230.0" spacing="16.0" HBox.hgrow="ALWAYS">
+         <children>
+            <VBox spacing="8.0" style="-fx-background-color: #1F1F21; -fx-border-width: 1; -fx-border-color: #373737; -fx-border-radius: 24;">
+               <children>
+                  <Label text="My Mind" textFill="#8baf8e">
+                     <font>
+                        <Font name="System Bold" size="24.0" />
+                     </font>
+                  </Label>
+                  <HBox>
+                     <children>
+                        <Label fx:id="contadorNotas" maxWidth="1.7976931348623157E308" text="Nenhuma nota" textFill="#858585" HBox.hgrow="ALWAYS">
+                           <font>
+                              <Font size="16.0" />
+                           </font>
+                        </Label>
+                        <ImageView fx:id="bttAdd" fitHeight="16.0" fitWidth="16.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@assets/icons/add_icon.png" />
+                           </image></ImageView>
+                     </children>
+                  </HBox>
+               </children>
+               <padding>
+                  <Insets bottom="24.0" left="24.0" right="24.0" top="24.0" />
+               </padding>
+            </VBox>
+            <ListView fx:id="listaNotas" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" style="-fx-background-color: transparent; -fx-border-width: 1; -fx-border-color: #373737; -fx-border-radius: 24;" stylesheets="@assets/styles/style.css" VBox.vgrow="ALWAYS">
+               <padding>
+                  <Insets bottom="24.0" left="24.0" right="24.0" top="24.0" />
+               </padding></ListView>
+         </children>
+      </VBox>
+      <VBox spacing="16.0" HBox.hgrow="ALWAYS">
+         <children>
+            <HBox maxWidth="1.7976931348623157E308" minWidth="800.0" style="-fx-background-color: #1F1F21; -fx-border-color: #373737; -fx-border-width: 1; -fx-border-radius: 24;">
+               <children>
+                  <VBox maxWidth="1.7976931348623157E308" spacing="8.0" HBox.hgrow="ALWAYS">
+                     <children>
+                        <TextField fx:id="tituloNota" maxWidth="-Infinity" promptText="Nova nota" style="-fx-background-color: none; -fx-padding: 0; -fx-text-fill: #e8e8e8;" VBox.vgrow="ALWAYS">
+                           <font>
+                              <Font name="System Bold" size="24.0" />
+                           </font>
+                        </TextField>
+                        <Label fx:id="dataNota" layoutX="10.0" layoutY="10.0" text="Data de modificação" textFill="#989393">
+                           <font>
+                              <Font size="16.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </VBox>
+               </children>
+               <padding>
+                  <Insets bottom="24.0" left="24.0" right="24.0" top="24.0" />
+               </padding>
+            </HBox>
+            <VBox layoutX="10.0" layoutY="10.0" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minWidth="800.0" style="-fx-background-color: #1F1F21; -fx-border-color: #373737; -fx-border-width: 1; -fx-border-radius: 24;" VBox.vgrow="ALWAYS">
+               <children>
+                  <TextArea fx:id="textoNota" prefHeight="200.0" prefWidth="200.0" stylesheets="@assets/styles/style.css" VBox.vgrow="ALWAYS">
+                     <padding>
+                        <Insets bottom="24.0" left="24.0" right="24.0" top="24.0" />
+                     </padding>
+                     <font>
+                        <Font size="16.0" />
+                     </font>
+                  </TextArea>
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+   </children>
+   <padding>
+      <Insets bottom="16.0" left="16.0" right="16.0" top="16.0" />
+   </padding>
+</HBox>
